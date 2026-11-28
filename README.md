@@ -61,9 +61,10 @@ Available color styles:
 - 🟢 Green
 - 🌈 Neon Rainbow
 
-## Disclaimer
+## Disclaimer/Guide to install
 
-This project is intended for rooted devices only. Compatibility may vary depending on Android version, ROM implementation, and available system hooks. Always create a backup before modifying system components.
+This project is intended for rooted devices only,works with temp root its a vector module//xposed module so install apk you should recieve a notification to activate module ,activate it and soft reboot then mount the app as a superuser/root the app (tested using Keernelsu..with vector2.2 module). 
+Compatibility may vary depending on Android version, ROM implementation, and available system hooks. Always create a backup before modifying system components.
 
 ## ❤️ Credits
 
