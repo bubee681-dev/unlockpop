@@ -1,0 +1,72 @@
+# 🚀 UnlockPop
+
+UnlockPop brings Dynamic Island-inspired animations and Huawei Mate-style live punch-hole interactions to rooted Android devices.
+
+## ✨ Features
+
+- 🔐 Face ID unlock animations
+- 👆 Fingerprint recognition animations
+- 🎧 Bluetooth device connection animations
+- 🎵 Audio jack connection animations
+- 🕳️ Huawei Mate-style punch-hole live dots
+- 🤖 Gemini notification alerts
+- 🎶 Music playback animations
+- 📞 Incoming call & Caller ID animations
+- ⏱️ Countdown timer alerts
+- 🎨 Custom themes:
+  - Blue
+  - Green
+  - Neon Rainbow
+
+## 📋 Requirements
+
+- Root or Temporary Root access
+- LSPosed / compatible hooking environment
+- Android device with supported system hooks
+
+## ✅ Tested On
+
+| Device | ROM | Status |
+|----------|----------|----------|
+| Redmi 12 4G | MIUI 14 | ✅ Working |
+| Redmi 12 4G | HyperOS 2 | ✅ Working |
+| Redmi 12 4G | HyperOS 3 | ✅ Working |
+
+## ⚠️ Compatibility
+
+UnlockPop may work on other Xiaomi, Redmi, POCO, and Android devices.
+
+Some ROMs may not expose the required biometric hooks. If UnlockPop cannot detect them:
+
+- ❌ Face ID animations may not work
+- ❌ Fingerprint animations may not work
+
+All other features such as Bluetooth, audio jack, music, Gemini notifications, timers, caller ID, and live dot animations should continue to function normally.
+
+## 🔧 Installation
+
+1. Install the module.
+2. Enable it in your hooking framework.
+3. Reboot your device.
+4. Configure your preferred color theme.
+5. Enjoy the animations.
+
+## 🎨 Customization
+
+Available color styles:
+
+- 🔵 Blue
+- 🟢 Green
+- 🌈 Neon Rainbow
+
+## Disclaimer
+
+This project is intended for rooted devices only. Compatibility may vary depending on Android version, ROM implementation, and available system hooks. Always create a backup before modifying system components.
+
+## ❤️ Credits
+
+Created for Android customization enthusiasts who want a modern Dynamic Island experience on their devices.
+
+---
+
+If you enjoy the project, please ⭐ star the repository and share feedback!
