@@ -1,5 +1,7 @@
 <img width="3534" height="2268" alt="image" src="https://github.com/user-attachments/assets/92ef2af7-69bf-49f6-8ac8-dfb8785def60" /># 🚀 UnlockPop
 
+https://github.com/user-attachments/assets/04c9907c-3745-4b16-99b7-ac1f95ba7c18
+
 UnlockPop brings Dynamic Island-inspired animations and Huawei Mate-style live punch-hole interactions to rooted Android devices.
 
 ## ✨ Features
