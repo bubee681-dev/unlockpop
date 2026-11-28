@@ -1,4 +1,4 @@
-# 🚀 UnlockPop
+<img width="3534" height="2268" alt="image" src="https://github.com/user-attachments/assets/92ef2af7-69bf-49f6-8ac8-dfb8785def60" /># 🚀 UnlockPop
 
 UnlockPop brings Dynamic Island-inspired animations and Huawei Mate-style live punch-hole interactions to rooted Android devices.
 
@@ -70,3 +70,11 @@ Created for Android customization enthusiasts who want a modern Dynamic Island e
 ---
 
 If you enjoy the project, please ⭐ star the repository and share feedback!
+
+💬 Community
+Join the UnlockPop community for support, updates, bug reports, and feature requests:
+
+👉 https://t.me/BBGFF0tb0_xmNmY0
+
+
+
