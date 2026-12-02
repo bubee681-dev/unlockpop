@@ -1,5 +1,7 @@
 name: Build
 on: [workflow_dispatch, push]
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -18,3 +20,8 @@ jobs:
         with:
           name: UnlockPop
           path: project/app/build/outputs/apk/debug/*.apk
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: UnlockPop build ${{ github.run_number }}
+          files: project/app/build/outputs/apk/debug/*.apk
